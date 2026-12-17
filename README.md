@@ -16,6 +16,16 @@ Five models predict the next gold close every weekday, and this chart updates it
 
 **[See the latest forecast](https://congnguyen46.github.io/gold-price-predictor/)** · [Code](https://github.com/CongNguyen46/gold-price-predictor) · Python, scikit-learn, LightGBM
 
+## SmartBank
+
+A personal finance app with LLM features, made by a team of five at UTS. I built the budgeting feature and the three AI servers that the whole app shares:
+
+- **MCP server:** gives the LLM read-only tools that call each feature's API.
+- **RAG server:** answers questions from approved documents, with citations.
+- **Multi-agent server:** planner, worker and reviewer agents do the work, then a person makes the final decision.
+
+**[Code](https://github.com/dtran-ship-it/SmartBanking)** · Python, Flask, Docker, Gemini API
+
 ## repo-overview
 
 A Claude Code plugin. Type `/overview` in any repository to see what it does, how it is organised, and how to run it.
@@ -29,8 +39,6 @@ A Claude Code plugin. Type `/overview` in any repository to see what it does, ho
 ## More projects
 
 **[CubeLab](https://cubelab-nine.vercel.app)** is a 3D Rubik's cube in your browser. Turn it by hand, race the timer, or let the app solve it. The solver is tested on 1,000 random cubes. React, TypeScript, Three.js. [Code](https://github.com/CongNguyen46/cubelab)
-
-**[SmartBank](https://github.com/dtran-ship-it/SmartBanking)** is a personal finance app with LLM features, made by a team of five at UTS. I built the budgeting feature and the shared MCP, RAG and multi-agent servers. Python, Flask, Docker, Gemini API.
 
 **[Medical symptom chatbot](https://github.com/bao040605/medical-chatbot-llm)** suggests possible conditions from a list of symptoms, using Naive Bayes, SVM and a local Llama 3.2. It is a course project, not medical advice.
 
