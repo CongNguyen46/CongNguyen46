@@ -1,6 +1,6 @@
 # Hi, I'm Bao
 
-I study Computer Science (Honours) at UTS in Sydney, majoring in AI and Data Analytics. I build AI based models, tools for working with LLMs and web apps. The gold forecast and CubeLab are live, so you can try them now.
+I study Bachelor of Computing Science (Honours) at UTS in Sydney, majoring in AI and Data Analytics. I build AI based models, tools for working with LLMs and web apps. The gold forecast and CubeLab are live, so you can try them now.
 
 I'm currently an intern at Bạch Mai Hospital in Hanoi, helping move its hospital information system (HIS) from desktop to web.
 
