@@ -2,6 +2,8 @@
 
 I study Computer Science (Honours) at UTS in Sydney, majoring in AI and Data Analytics. I build web apps, forecasting models and tools for working with LLMs. The gold forecast and CubeLab are live, so you can try them now.
 
+I'm currently an intern at Bạch Mai Hospital in Hanoi, helping move its hospital information system (HIS) from desktop to web.
+
 ## Gold price forecast
 
 <p>
@@ -34,4 +36,4 @@ A Claude Code plugin. Type `/overview` in any repository to see what it does, ho
 
 ## Contact
 
-[congbao.workspace@gmail.com](mailto:congbao.workspace@gmail.com)
+[congbao04062005@gmail.com](mailto:congbao04062005@gmail.com)
